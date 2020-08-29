@@ -1,11 +1,15 @@
-catchy headline, one sentence on what it is, get started button
+Use [tailscale](https://www.tailscale.com/) for inspiration.
 
-big images 'showing' what it can do with small text
+- catchy headline
+- one sentence on what it is
+- get started button
 
-a few relevant navbars at the top
+- big images 'showing' what it can do with small text
 
-platform availability (images from different terminals)
+- a few relevant navbars at the top
 
-use cases
+- platform availability (images from different terminals)
+
+- 'for everyone', and list specific types of users.
 
 
